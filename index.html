@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Xtrada+ | Aprenda a usar a IA na prática</title>
+  <meta name="description" content="Aprenda a utilizar inteligência artificial, ferramentas digitais e automação para desenvolver habilidades, criar soluções e explorar novas oportunidades na internet.">
+  <meta name="theme-color" content="#06080A">
+  <meta name="robots" content="index, follow">
+  <!-- PREENCHER após publicar: <link rel="canonical" href="https://SEU-DOMINIO/"> -->
+
+  <!-- Open Graph / compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Xtrada+">
+  <meta property="og:title" content="Xtrada+ | Aprenda a usar a IA na prática">
+  <meta property="og:description" content="Inteligência artificial, automação e ferramentas digitais explicadas de forma prática para iniciantes.">
+  <!-- PREENCHER após publicar: troque por URL absoluta, ex.: https://SEU-DOMINIO/assets/og-image.png -->
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Xtrada+ — Aprenda a usar a IA na prática">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xtrada+ | Aprenda a usar a IA na prática">
+  <meta name="twitter:description" content="Inteligência artificial, automação e ferramentas digitais explicadas de forma prática para iniciantes.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- Ícones reutilizáveis -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" /></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H12L11 22l8.5-11.5H12L13 2z"/></symbol>
+    <symbol id="i-growth" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12C12 7 8 4 3.5 4 3.5 9 7 12 12 12z"/><path d="M12 14c0-4 3-7 8.5-7 0 4.5-3.5 7-8.5 7z"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 13.6 13.6 22l-2.3-2.3a4 4 0 0 0-5-5L2 10.4 10.4 2l2.3 2.3a4 4 0 0 0 2 2z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.3 4.6 5 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="logo" href="#topo" aria-label="Xtrada+ — início">
+        <span class="logo-word">Xtrada</span><span class="logo-plus" aria-hidden="true">+</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cursos">Produtos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#para-quem">Para quem é</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#cursos">Ver produtos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 1. HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span>Educação digital · IA · Automação</p>
+          <h1 id="hero-title" class="reveal">
+            A tecnologia pode abrir novas oportunidades.
+            <span class="grad-text">Aprenda a usar a IA na prática.</span>
+          </h1>
+          <p class="lead reveal">Aprenda a utilizar inteligência artificial, ferramentas digitais e automação para desenvolver habilidades, criar soluções e explorar novas oportunidades na internet.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary btn-lg" href="#cursos">
+              Conhecer os produtos
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#sobre">Explorar a Xtrada+</a>
+          </div>
+        </div>
+
+        <!-- Ilustração: fluxo de trabalho com IA (decorativa) -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="ai-window">
+            <div class="ai-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="ai-bar-title">assistente.ia</span>
+            </div>
+            <div class="ai-body">
+              <div class="ai-msg ai-msg-user">
+                <span class="ai-label">Você</span>
+                <p class="typing">Crie 3 ideias de post para uma padaria de bairro</p>
+              </div>
+              <div class="ai-msg ai-msg-bot">
+                <span class="ai-label ai-label-bot"><svg class="icon"><use href="#i-plus"/></svg>IA</span>
+                <ul class="ai-list">
+                  <li><span>01</span>Bastidores da fornada da manhã</li>
+                  <li><span>02</span>O pão mais pedido da semana</li>
+                  <li><span>03</span>Combo café + pão de queijo</li>
+                </ul>
+              </div>
+              <div class="ai-flow">
+                <span class="chip chip-blue">Prompt</span>
+                <span class="flow-line"></span>
+                <span class="chip chip-blue">Ideias</span>
+                <span class="flow-line"></span>
+                <span class="chip chip-green">Conteúdo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. APRESENTAÇÃO DA MARCA -->
+    <section class="section" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span>+</span> Sobre a Xtrada+</p>
+          <h2 id="sobre-title">Conhecimento que se transforma em <span class="hl">possibilidades.</span></h2>
+          <p class="section-text">A Xtrada+ nasceu para tornar a tecnologia mais acessível. Nosso objetivo é mostrar como qualquer pessoa pode aprender a utilizar ferramentas digitais e inteligência artificial para desenvolver habilidades práticas e criar novas oportunidades.</p>
+        </div>
+
+        <ul class="pillars" role="list">
+          <li class="card pillar reveal">
+            <span class="icon-box icon-blue"><svg class="icon"><use href="#i-chip"/></svg></span>
+            <h3>Inteligência Artificial</h3>
+            <p>Entenda como usar ferramentas de IA no dia a dia, de forma simples e aplicável.</p>
+          </li>
+          <li class="card pillar reveal">
+            <span class="icon-box icon-green"><svg class="icon"><use href="#i-bolt"/></svg></span>
+            <h3>Automação e Produtividade</h3>
+            <p>Conheça recursos digitais que ajudam a organizar tarefas e ganhar agilidade.</p>
+          </li>
+          <li class="card pillar reveal">
+            <span class="icon-box icon-mix"><svg class="icon"><use href="#i-growth"/></svg></span>
+            <h3>Renda Extra e Negócios Digitais</h3>
+            <p>Explore caminhos para aplicar o que aprende em projetos e oportunidades na internet.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. PRODUTOS (renderizados a partir de PRODUCTS em config.js) -->
+    <section class="section section-products" id="cursos" aria-labelledby="cursos-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span>+</span> Produtos disponíveis</p>
+          <h2 id="cursos-title">Escolha por onde <span class="hl">começar.</span></h2>
+          <p class="section-text">Conteúdos objetivos, pensados para você aplicar o que aprende.</p>
+        </div>
+
+        <div class="products" id="products-list"></div>
+        <noscript><p class="noscript">Ative o JavaScript para visualizar os produtos.</p></noscript>
+      </div>
+    </section>
+
+    <!-- 4. DIFERENCIAIS -->
+    <section class="section" id="diferenciais" aria-labelledby="dif-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span>+</span> Por que aprender com a Xtrada+?</p>
+          <h2 id="dif-title">Menos complicação. <span class="hl">Mais aplicação prática.</span></h2>
+        </div>
+
+        <ol class="features" role="list">
+          <li class="card feature reveal">
+            <span class="feature-num">01</span>
+            <span class="icon-box icon-green"><svg class="icon"><use href="#i-sprout"/></svg></span>
+            <h3>Conteúdo acessível para iniciantes</h3>
+            <p>Explicações diretas, sem jargões desnecessários.</p>
+          </li>
+          <li class="card feature reveal">
+            <span class="feature-num">02</span>
+            <span class="icon-box icon-blue"><svg class="icon"><use href="#i-tool"/></svg></span>
+            <h3>Ferramentas e tecnologias aplicáveis</h3>
+            <p>Recursos que você pode colocar em uso no seu contexto.</p>
+          </li>
+          <li class="card feature reveal">
+            <span class="feature-num">03</span>
+            <span class="icon-box icon-green"><svg class="icon"><use href="#i-target"/></svg></span>
+            <h3>Aprendizado orientado à prática</h3>
+            <p>O foco está em fazer, não apenas em entender a teoria.</p>
+          </li>
+          <li class="card feature reveal">
+            <span class="feature-num">04</span>
+            <span class="icon-box icon-blue"><svg class="icon"><use href="#i-loop"/></svg></span>
+            <h3>Conhecimento em evolução contínua</h3>
+            <p>Habilidades que podem ser desenvolvidas e aprofundadas com o tempo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. PARA QUEM É -->
+    <section class="section" id="para-quem" aria-labelledby="pq-title">
+      <div class="container">
+        <div class="audience-wrap card reveal">
+          <div class="section-head">
+            <p class="kicker"><span>+</span> Para quem é</p>
+            <h2 id="pq-title">Feito para quem quer <span class="hl">começar.</span></h2>
+            <p class="section-text">Você pode se identificar com a proposta da Xtrada+ se é uma destas pessoas:</p>
+          </div>
+          <ul class="audience" role="list">
+            <li><svg class="icon"><use href="#i-check"/></svg>Pessoas que querem aprender IA</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Trabalhadores que procuram desenvolver novas habilidades</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Estudantes interessados em tecnologia</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Pessoas que desejam explorar renda extra</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Empreendedores que querem melhorar seus negócios</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Iniciantes no universo digital</li>
+          </ul>
+          <a class="btn btn-primary" href="#cursos">
+            Ver os produtos disponíveis
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ (renderizado a partir de FAQ em config.js) -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <div class="section-head section-head-center reveal">
+          <p class="kicker"><span>+</span> Perguntas frequentes</p>
+          <h2 id="faq-title">Ficou com alguma <span class="hl">dúvida?</span></h2>
+        </div>
+        <div class="faq" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 7. CTA FINAL -->
+    <section class="section section-cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <h2 id="cta-title">Sua próxima habilidade <span class="grad-text">pode começar aqui.</span></h2>
+          <p>Conheça nossos conteúdos, explore novas ferramentas e descubra como a tecnologia pode fazer parte dos seus próximos projetos.</p>
+          <a class="btn btn-primary btn-lg" href="#cursos">
+            Explorar os produtos
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. RODAPÉ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#topo" aria-label="Xtrada+ — voltar ao topo">
+          <span class="logo-word">Xtrada</span><span class="logo-plus" aria-hidden="true">+</span>
+        </a>
+        <p>Educação digital, inteligência artificial e automação.</p>
+      </div>
+
+      <ul class="social" role="list">
+        <li><a data-link="instagram" data-external href="#"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>@xtrada.inc</a></li>
+        <li><a data-link="tiktok" data-external href="#"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg>@xtradax</a></li>
+      </ul>
+
+      <ul class="legal" role="list">
+        <li><a data-link="politicaPrivacidade" data-external href="#">Política de Privacidade</a></li>
+        <li><a data-link="termosUso" data-external href="#">Termos de Uso</a></li>
+      </ul>
+
+      <p class="copyright">© <span id="year"></span> Xtrada+. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- CTA fixo no celular -->
+  <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+    <p><span id="sticky-price"></span></p>
+    <a class="btn btn-primary btn-sm" href="#cursos" tabindex="-1">Ver produtos</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
